@@ -1,0 +1,123 @@
+html {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+@keyframes lighting {
+  0% {
+    background: linear-gradient(orangered, yellow, orange);
+  }
+}
+.canvas {
+  background-color: grey;
+  width: 100vw;
+  height: 100vh;
+}
+.sky {
+  width: 100vw;
+  height: 50vh;
+  background: linear-gradient(
+      rgba(0, 0, 255, 0.271),
+      rgb(83, 200, 246),
+      rgb(24, 187, 241)
+    ),
+    rgb(43, 67, 250);
+  position: relative;
+}
+
+.sun {
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(
+      rgba(255, 255, 0, 0.709),
+      rgb(217, 217, 134),
+      lightyellow
+    ),
+    azure;
+  position: absolute;
+  left: 10px;
+  bottom: -100px;
+  border-radius: 50%;
+  box-shadow: 0 0 15px 15px azure;
+}
+.buildings {
+  width: 100vw;
+  height: 50vh;
+  background: linear-gradient(-160deg, skyblue, teal, green);
+}
+
+.silo-1 {
+  width: 45px;
+  height: 150px;
+  background: linear-gradient(to right, black, darkgrey, grey, darkgrey, black);
+  position: absolute;
+  bottom: 0;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+.silo-2 {
+  width: 50px;
+  height: 175px;
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(to right, black, gray, black);
+  left: 46px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+.house {
+  width: 25vw;
+  height: 25vh;
+  background-color: rgb(223, 168, 192);
+  position: absolute;
+  bottom: 0;
+  right: 50px;
+}
+.chimney {
+  width: 10px;
+  height: 20px;
+  background-color: black;
+  position: absolute;
+  top: -30px;
+  left: 20px;
+}
+.roof {
+  width: 33vw;
+  height: 10vh;
+  background-color: brown;
+  position: absolute;
+  top: -20px;
+  left: -40px;
+  border-top-left-radius: 90%;
+  border-top-right-radius: 40%;
+  box-shadow: 4px 4px 10px 1px;
+}
+.window {
+  width: 50px;
+  height: 30px;
+  background: linear-gradient(40deg, grey, lightgrey, white, grey);
+  position: absolute;
+  top: 35px;
+  right: 25px;
+  border: 2px solid brown;
+}
+.door {
+  background-color: red;
+  width: 20px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+  border: 2px solid black;
+}
+.door-knob {
+  width: 5px;
+  height: 5px;
+  background-color: silver;
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+  box-shadow: 2px 2px 3px 1px;
+}
